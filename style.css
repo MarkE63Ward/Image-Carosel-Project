@@ -1,0 +1,47 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+   background-color: rgb(48, 48, 48);
+
+}
+
+.MainContainer {
+  height: 90vh;
+  width: 100vw;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+.ImageContainer {
+  width: 70vw;
+  height: 80vh;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+
+
+
+  
+}
+
+img {
+  display: none;
+  width: 70vw;
+  height: 80vh;
+  aspect-ratio: 16 / 9;
+  box-shadow: 20px 20px 100px rgba(255, 255, 255, 0.575);
+  border-radius: 100px;
+}
+.visible {
+  display: flex;
+}
+.breadcrumbs {
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+i {
+  cursor: pointer;
+}
